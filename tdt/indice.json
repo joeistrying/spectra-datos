@@ -1,5 +1,5 @@
 {
- "version": "2026-12-26 12:47",
+ "version": "2026-12-26 12:57",
  "paises": {
   "AD": {
    "archivo": "europa/ad.json",
@@ -195,7 +195,7 @@
   },
   "ES": {
    "archivo": "europa/es.json",
-   "version": "2026-12-26 12:44"
+   "version": "2026-12-26 12:57"
   },
   "ES_municipios": {
    "archivo": "europa/es_municipios.json",
